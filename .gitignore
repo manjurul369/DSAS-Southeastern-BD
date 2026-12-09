@@ -1,0 +1,18 @@
+# outputs (recreated by run_all.py)
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ArcGIS metadata written by DSAS (not read by the code; contain the operator's contact details)
+data/**/*.xml
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
