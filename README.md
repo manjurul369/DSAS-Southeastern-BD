@@ -2,8 +2,15 @@
 
 Code and data for the article
 
-> **Multi-Interval Shoreline Response Regimes and Multi-Horizon Forecast Evaluation along the Southeastern Coast, Bangladesh (1990–2025)**
-> [Author 1], [Author 2], [Author 3], … (author list as in the manuscript)
+> **Multi-Interval Shoreline Response Regimes and Multi-Horizon Forecast Evaluation along the Southeastern Coast, Bangladesh (1990–2025)**<br>
+> Anindo Paul Sourav<sup>a</sup>, Md Manjurul Islam<sup>b</sup>, Tama Sikder<sup>c</sup>, Mahfuj Ahmed<sup>a</sup>, Arabe Khan<sup>d</sup>, Dhiman Kumer Roy<sup>a,*</sup>
+>
+> <sup>a</sup> Department of Geology and Mining, University of Barishal, Barishal 8254, Bangladesh<br>
+> <sup>b</sup> Department of Soil, Water and Environment, University of Barishal, Barishal 8254, Bangladesh<br>
+> <sup>c</sup> Department of Botany, University of Barishal, Barishal 8254, Bangladesh<br>
+> <sup>d</sup> Civil and Environmental Engineering, Ritsumeikan University, Japan<br>
+> <sup>*</sup> Corresponding author: Dhiman Kumer Roy (dhimans14@yahoo.com)
+>
 > Submitted to *Computers & Geosciences*.
 
 ## Description
@@ -27,7 +34,7 @@ it, and `docs/WORKFLOW.md` describes the processing chain.
 | | |
 |---|---|
 | Name of the code | charsharat-patenga-shoreline (version 1.0.0) |
-| Contact | Dhiman Kumer Roy (corresponding author), Department of Geology and Mining, University of Barisal, Barisal 8200, Bangladesh; [e-mail address] |
+| Contact | Dhiman Kumer Roy (corresponding author), Department of Geology and Mining, University of Barishal, Barishal 8254, Bangladesh; dhimans14@yahoo.com |
 | Hardware requirements | Any computer with ≥ 4 GB RAM; no GPU. Tested on macOS 26, Apple M5 (10 cores), 16 GB RAM |
 | Program language | Python 3 (≥ 3.11, tested with 3.14.6); Google Earth Engine JavaScript API (`gee/`) |
 | Software required | numpy, pandas, scipy, scikit-learn, XGBoost, LightGBM, matplotlib, geopandas, shapely, pyproj, pyogrio, openpyxl (versions pinned in `requirements.txt`); all open source |
