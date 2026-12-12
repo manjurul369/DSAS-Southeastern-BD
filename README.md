@@ -33,14 +33,14 @@ it, and `docs/WORKFLOW.md` describes the processing chain.
 
 | | |
 |---|---|
-| Name of the code | charsharat-patenga-shoreline (version 1.0.0) |
+| Name of the code | DSAS-Southeastern-BD (version 1.0.0) |
 | Contact | Dhiman Kumer Roy (corresponding author), Department of Geology and Mining, University of Barishal, Barishal 8254, Bangladesh; dhimans14@yahoo.com |
 | Hardware requirements | Any computer with ≥ 4 GB RAM; no GPU. Tested on macOS 26, Apple M5 (10 cores), 16 GB RAM |
 | Program language | Python 3 (≥ 3.11, tested with 3.14.6); Google Earth Engine JavaScript API (`gee/`) |
 | Software required | numpy, pandas, scipy, scikit-learn, XGBoost, LightGBM, matplotlib, geopandas, shapely, pyproj, pyogrio, openpyxl (versions pinned in `requirements.txt`); all open source |
 | Program size | About 0.4 MB of source code (≈ 13,000 lines); 94 MB of input data (`data/`) |
 | Licence | Code: MIT. Data: CC BY 4.0 |
-| Source code | [repository URL] |
+| Source code | https://github.com/manjurul369/DSAS-Southeastern-BD |
 
 ## Quick test
 
@@ -70,8 +70,8 @@ The test writes to a temporary folder and does not modify `results/`. Exit code 
 ## Installation
 
 ```bash
-git clone [repository URL]
-cd charsharat-patenga-shoreline
+git clone https://github.com/manjurul369/DSAS-Southeastern-BD.git
+cd DSAS-Southeastern-BD
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
