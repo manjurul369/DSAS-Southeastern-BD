@@ -2,9 +2,13 @@
 
 ![Workflow](Workflow_flowchart.png)
 
-The steps before the DSAS 6.1 outputs (Landsat Collection 2 Level-2 imagery from Google Earth
-Engine, MNDWI water/land separation, shoreline digitising and the DSAS 6.1 runs) are described in
-Section 3 of the manuscript. This repository starts from the DSAS 6.1 outputs in `data/`.
+## Upstream — MNDWI images and DSAS 6.1 (`gee/`)
+
+`gee/mndwi_landsat_1990_2025.js` (Google Earth Engine) selects one cloud-masked Landsat Collection 2
+Level-2 date per target year (February preferred, January–March fallback), computes MNDWI and
+exports it as a GeoTIFF (EPSG:32646, 30 m). The shorelines were digitised manually from these images
+and analysed with the standalone DSAS 6.1 application (Section 3 of the manuscript). The Python code
+starts from the DSAS 6.1 outputs in `data/`.
 
 ## Part A — shoreline response regimes (`src/regimes/`)
 
@@ -24,6 +28,9 @@ Section 3 of the manuscript. This repository starts from the DSAS 6.1 outputs in
 5. **a5 – alongshore continuity.** Runs of consecutive transects with the same regime, their
    length, and the adjacency matrix of regimes (Table 4, S1, S2).
 6. **a6 – manuscript tables.** Tables 2, 3, 4, S1 and S2 in the published layout.
+
+`standalone/shoreline_response_3_3_3_4.py` performs steps a1, a3 and a5 in one command-line script
+and gives identical tables.
 
 ## Part B — forecasting (`src/forecasting/`)
 

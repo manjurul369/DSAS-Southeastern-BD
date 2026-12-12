@@ -14,6 +14,7 @@ Outputs: results/regimes/05_alongshore_continuity/
 
 Run from the repository root:  python src/regimes/a5_alongshore_continuity.py
 """
+import os
 import sys
 from pathlib import Path
 
@@ -1067,8 +1068,8 @@ Study period: 1990-2025
 
 INPUT DATA
 --------------------------------------------------
-Master database: {MASTER_FILE.relative_to(ROOT)}
-Transect geometry: {Path(transect_path).relative_to(ROOT)}
+Master database: {os.path.relpath(MASTER_FILE, ROOT)}
+Transect geometry: {os.path.relpath(transect_path, ROOT)}
 
 Master-matched transects: {len(gdf)}
 Excluded unmatched IDs: {unmatched_ids}
@@ -1119,7 +1120,7 @@ TOTAL REPRESENTED SUPPORT (km): {cell_widths.sum()/1000:.4f}
 
 OUTPUT FOLDER
 --------------------------------------------------
-{OUT.relative_to(ROOT)}
+{os.path.relpath(OUT, ROOT)}
 """
 
 report_path = OUT / "10_Method_and_QA_Report.txt"

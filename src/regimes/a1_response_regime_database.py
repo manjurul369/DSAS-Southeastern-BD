@@ -98,7 +98,7 @@ DOMINANCE_THRESHOLD = 0.20
 GEOMETRY_P95_TOLERANCE_M = 5.0
 MIN_GEOMETRY_OVERLAP = 0.95
 
-TARGET_CRS = "EPSG:32645"
+TARGET_CRS = "EPSG:32646"  # WGS 84 / UTM zone 46N, CRS of all DSAS inputs
 
 # Expected EPR uncertainty for 10 m uncertainty at
 # both ends of a five-year interval.
